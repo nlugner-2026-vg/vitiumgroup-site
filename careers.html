@@ -1,347 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<<<<<<< HEAD
-    <!-- ========================================================= -->
-    <!-- VITIUM GROUP - CAREERS PAGE                              -->
-    <!-- Layout and branding aligned with index.html (master).    -->
-    <!-- Fully audited. No placeholders. No assumptions.          -->
-    <!-- ========================================================= -->
+    <!--
+        ================================================================
+        VITIUMGROUP LTD - CAREERS PAGE
+        ================================================================
+        Purpose:
+        Public Careers page aligned with the current VitiumGroup
+        philosophy and website styling.
 
+        Dependencies:
+        - styles.css
+        - assets/logos/VITIUM-VERITAS_symbol_100-LOGO.png
+
+        Quality controls:
+        - No inline styling
+        - No JavaScript dependency
+        - No tracking technologies
+        - No placeholder links
+        - No unverified vacancy claims
+        - Internet of Things is written in full at first use
+        ================================================================
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vitium Group | Careers</title>
-
-    <!-- ========================================================= -->
-    <!-- INLINE BRANDING + LAYOUT CSS (MATCHES INDEX.HTML)        -->
-    <!-- ========================================================= -->
-    <style>
-        /* === GLOBAL PAGE SETTINGS === */
-        body {
-            margin: 0;
-            font-family: "Segoe UI", Arial, sans-serif;
-            background-color: #0b1a33; /* deep navy background */
-            color: #ffffff;
-            text-align: center;
-        }
-
-        /* === GREY BAR ABOVE ORANGE MENU BAR === */
-        header {
-            background-color: #d9d9d9; /* light grey */
-            height: 40px;
-            line-height: 40px;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            color: #000;
-        }
-
-        /* === ORANGE MENU BAR (NEW 10-ITEM MENU) === */
-        nav {
-            background-color: #f57c00; /* VERITAS orange */
-            height: 40px;
-            line-height: 40px;
-        }
-
-        nav ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav li {
-            display: inline-block;
-            margin: 0 12px;
-        }
-
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 15px;
-        }
-
-        nav a:hover,
-        nav a.active {
-            text-decoration: underline;
-        }
-
-        /* === MAIN CONTAINER === */
-        .container {
-            margin-top: 30px;
-            padding: 0 20px 80px 20px; /* extra bottom padding above fixed footer */
-        }
-
-        /* === VERITAS EMBLEM === */
-        .logo-veritas {
-            width: 100px;
-            margin-top: 20px;
-            margin-bottom: 25px;
-        }
-
-        /* === SECTION HEADERS === */
-        h1, h2 {
-            color: #f57c00; /* VERITAS orange */
-            letter-spacing: 1px;
-        }
-
-        h1 {
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
-
-        h2 {
-            font-size: 22px;
-            margin-top: 40px;
-            margin-bottom: 8px;
-        }
-
-        /* === ORANGE DIVIDER === */
-        .divider {
-            width: 750px;
-            height: 1px;
-            background-color: #f57c00;
-            margin: 0 auto 15px auto;
-        }
-
-        /* === TEXT BLOCKS === */
-        .text-block {
-            font-size: 16px;
-            max-width: 750px;
-            margin: 0 auto;
-            line-height: 1.6;
-            color: #dcdcdc;
-        }
-
-        /* === BULLETED LISTS === */
-        ul.careers-list,
-        ul.expectations {
-            list-style-type: none;
-            padding: 0;
-            margin: 0 auto;
-            max-width: 450px;
-            text-align: left;
-            color: #dcdcdc;
-        }
-
-        ul.careers-list li::before,
-        ul.expectations li::before {
-            content: "• ";
-            color: #f57c00;
-        }
-
-        /* === FOOTER (FIXED) === */
-        footer {
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            background-color: #f57c00;
-            padding: 10px 0;
-            font-size: 13px;
-            letter-spacing: 0.5px;
-            color: #fff;
-        }
-    </style>
-=======
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vitium Group | Careers</title>
-  <link rel="stylesheet" href="styles.css">
->>>>>>> baaf5380f8652c6fa70dda636ea207b3be024a76
+    <meta name="description" content="Careers at VitiumGroup Ltd. Discover the values, skills and capability areas that support our work addressing real-world infrastructure challenges.">
+    <title>Careers | VitiumGroup Ltd</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-<<<<<<< HEAD
-    <!-- ========================================================= -->
-    <!-- GREY BAR ABOVE ORANGE MENU BAR                           -->
-    <!-- ========================================================= -->
-    <header>
-        VITIUM GROUP
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="top-bar">
+            <a class="brand-link" href="index.html" aria-label="VitiumGroup Ltd home">
+                <img class="site-logo" src="assets/logos/VITIUM-VERITAS_symbol_100-LOGO.png" alt="VitiumGroup Ltd" width="100" height="100">
+            </a>
+        </div>
+        <nav class="site-navigation" aria-label="Primary navigation">
+            <ul class="site-navigation-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="careers.html" aria-current="page">Careers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </header>
-
-    <!-- ========================================================= -->
-    <!-- ORANGE MENU BAR (NEW 10-ITEM MENU)                       -->
-    <!-- ========================================================= -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About VERITAS</a></li>
-            <li><a href="products-services.html">Products / Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="academy.html">Academy</a></li>
-            <li><a class="active" href="careers.html">Careers</a></li>
-            <li><a href="partners.html">Partners</a></li>
-            <li><a href="news.html">News</a></li>
-            <li><a href="support.html">Support</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <!-- ========================================================= -->
-    <!-- MAIN CONTENT - CAREERS                                   -->
-    <!-- ========================================================= -->
-    <div class="container">
-
-        <!-- VERITAS EMBLEM -->
-        <img src="assets/logos/VITIUM-VERITAS_symbol_100-LOGO.png" class="logo-veritas" alt="VERITAS Emblem">
-
-        <!-- PAGE TITLE -->
-        <h1>CAREERS</h1>
-        <div class="divider"></div>
-        <p class="text-block">
-            Vitium Group is building operator‑grade digital infrastructure capabilities. Our work requires
-            clarity, discipline, and a commitment to truth‑driven systems. We recruit individuals who thrive
-            in structured environments and who understand the importance of evidence‑based operations.
-        </p>
-
-        <!-- CAREER PATHS -->
-        <h2>CAREER PATHS</h2>
-        <div class="divider"></div>
-        <p class="text-block">
-            We offer structured career paths aligned with the operational roles within the VERITAS ecosystem.
-            Each path is designed to support long‑term capability development and operational excellence.
-        </p>
-
-        <ul class="careers-list">
-            <li>Admin governance and oversight roles.</li>
-            <li>Office programme and reporting roles.</li>
-            <li>Field operations and evidence‑capture roles.</li>
-            <li>Unified operational coordination roles.</li>
-            <li>Technical implementation and workflow engineering roles.</li>
-        </ul>
-
-        <!-- EXPECTATIONS -->
-        <h2>WHAT WE EXPECT</h2>
-        <div class="divider"></div>
-        <p class="text-block">
-            Vitium Group operates with a disciplined, operator‑grade mindset. We expect every team member to
-            uphold the principles that define our work and the VERITAS platform.
-        </p>
-
-        <ul class="expectations">
-            <li>Commitment to truth, integrity, and evidence‑driven operations.</li>
-            <li>Structured, disciplined approach to workflows and governance.</li>
-            <li>Clear communication and accountability under pressure.</li>
-            <li>Respect for chain‑of‑custody and operational integrity.</li>
-            <li>Continuous improvement and long‑term capability development.</li>
-        </ul>
-
-        <!-- PURPOSE -->
-        <h2>WHY JOIN VITIUM GROUP</h2>
-        <div class="divider"></div>
-        <p class="text-block">
-            Joining Vitium Group means contributing to systems that protect truth, strengthen communities,
-            and support organisations operating in complex, high‑pressure environments. Our work has impact,
-            longevity, and purpose.
-        </p>
-
-    </div>
-
-    <!-- ========================================================= -->
-    <!-- FOOTER                                                   -->
-    <!-- ========================================================= -->
-    <footer>
-        © 2026 Vitium Group. All rights reserved. Patent Pending.
+    <main id="main-content">
+        <section class="page-section" aria-labelledby="careers-title">
+            <div class="content">
+                <div class="section-heading">
+                    <p class="eyebrow">Careers at VitiumGroup Ltd</p>
+                    <h1 id="careers-title">Common Sense for the Common Good</h1>
+                    <p class="section-lead">There is no “I” in team.</p>
+                    <p>At VitiumGroup, we believe the wider team includes the people, communities, organisations and society affected by the infrastructure we all depend upon.</p>
+                    <p>We address real-world infrastructure challenges through a holistic, pragmatic and evidence-led approach, improving resilience in the process to help deliver better outcomes.</p>
+                </div>
+                <div class="statement-panel">
+                    <h2>Adopt. Adapt. Improve.</h2>
+                    <p><strong>Adopt</strong> proven ideas, systems and capabilities where they already work.</p>
+                    <p><strong>Adapt</strong> them where circumstances, needs or risks genuinely require something different.</p>
+                    <p><strong>Improve</strong> them where evidence, experience and practical judgement demonstrate an opportunity for a better outcome.</p>
+                    <p><strong>Don’t reinvent what already works. Don’t change what doesn’t need changing. Improve where evidence shows that we can do better.</strong></p>
+                </div>
+            </div>
+        </section>
+        <section class="page-section page-section-alt" aria-labelledby="working-with-us-title">
+            <div class="content">
+                <div class="section-heading">
+                    <p class="eyebrow">Working with us</p>
+                    <h2 id="working-with-us-title">Purpose, responsibility and practical capability</h2>
+                    <p>Our work brings together practical thinking, engineering, technology, resilience and assurance around challenges that matter to infrastructure and society.</p>
+                </div>
+                <div class="capability-grid">
+                    <article class="capability-card"><p class="card-label">Practical thinking</p><h3>Real-world focus</h3><p>We value people who understand the difference between an interesting idea and a useful capability that can contribute to better outcomes.</p></article>
+                    <article class="capability-card"><p class="card-label">Evidence</p><h3>Clear judgement</h3><p>Decisions should be supported by appropriate evidence, honest assessment and a willingness to challenge assumptions.</p></article>
+                    <article class="capability-card"><p class="card-label">Responsibility</p><h3>Wider consequences</h3><p>We consider the potential effects of our work on people, communities, organisations, infrastructure and the environment.</p></article>
+                    <article class="capability-card"><p class="card-label">Improvement</p><h3>Continuous learning</h3><p>We preserve what works, adapt where necessary and improve where evidence demonstrates that a better outcome is possible.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="page-section" aria-labelledby="capability-areas-title">
+            <div class="content">
+                <div class="section-heading">
+                    <p class="eyebrow">Capability areas</p>
+                    <h2 id="capability-areas-title">Skills that may support our work</h2>
+                    <p>VitiumGroup’s developing work may require a broad range of practical, technical, operational and governance capability.</p>
+                </div>
+                <div class="capability-grid">
+                    <article class="capability-card"><h3>Engineering and infrastructure</h3><p>Practical engineering, infrastructure, utilities, resilience and operational capability.</p></article>
+                    <article class="capability-card"><h3>Digital, data and Internet of Things</h3><p>Connected systems, sensing, telemetry, data, integration and appropriate Internet of Things capability.</p></article>
+                    <article class="capability-card"><h3>Assurance and governance</h3><p>Verification, evidence, traceability, auditability, responsible governance and controlled improvement.</p></article>
+                    <article class="capability-card"><h3>Programme and operational support</h3><p>Planning, coordination, reporting, procurement, supply-chain engagement and practical delivery support.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="page-section page-section-alt" aria-labelledby="values-title">
+            <div class="content">
+                <div class="section-heading"><p class="eyebrow">What we value</p><h2 id="values-title">How we work matters</h2><p>Capability is the means. Beneficial outcomes are the point.</p></div>
+                <div class="split-layout">
+                    <div class="split-content">
+                        <h3>We value people who:</h3>
+                        <p>Think holistically and consider the wider system, rather than viewing each challenge in isolation.</p>
+                        <p>Apply practical judgement without creating unnecessary complexity.</p>
+                        <p>Communicate clearly, act responsibly and distinguish evidence from assumption.</p>
+                        <p>Respect different perspectives and understand that effective teamwork extends beyond an individual role or organisation.</p>
+                        <p>Support health, safety, wellbeing, sustainability and beneficial social and societal outcomes.</p>
+                    </div>
+                    <aside class="principle-panel" aria-labelledby="team-principle-title"><h3 id="team-principle-title">The wider team</h3><p>The wider team includes the people, communities, organisations and society affected by the infrastructure we all depend upon.</p><p><strong>Common Sense for the Common Good.</strong></p></aside>
+                </div>
+            </div>
+        </section>
+        <section class="page-section call-to-action-section" aria-labelledby="opportunities-title">
+            <div class="content">
+                <p class="eyebrow">Opportunities</p>
+                <h2 id="opportunities-title">Careers and collaboration</h2>
+                <p>This page does not currently advertise specific vacancies.</p>
+                <p>Relevant career, specialist and collaboration opportunities will be published when they are available. General enquiries can be submitted through the contact page.</p>
+                <a class="button button-primary" href="contact.html">Contact VitiumGroup</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="content-shell footer-content">
+            <p>&copy; 2026 VitiumGroup Ltd. All rights reserved.</p>
+            <nav aria-label="Footer navigation">
+                <ul class="footer-navigation-list">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="careers.html" aria-current="page">Careers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </footer>
-=======
-  <header>VITIUM GROUP</header>
-
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About Vitium</a></li>
-      <li><a href="solutions.html">Industry Solutions</a></li>
-      <li><a href="veritas.html">VERITAS Platform</a></li>
-      <li><a href="visl.html">VISL™</a></li>
-      <li><a href="products-services.html">Products / Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="academy.html">Academy</a></li>
-      <li><a href="careers.html" class="active">Careers</a></li>
-      <li><a href="partners.html">Partners</a></li>
-      <li><a href="news.html">News</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-
-  <div class="container">
-
-    <img src="assets/logos/VITIUM-VERITAS_symbol_100-LOGO.png"
-         alt="Vitium Group Emblem"
-         class="brand-logo">
-
-    <h1>Careers at Vitium Group</h1>
-
-    <div class="text-block-center">
-      <p style="font-size:1.2rem;font-weight:bold;">
-        Join a disciplined, forward‑leaning organisation building evidence governance systems and intelligent sensing technologies.
-      </p>
-      <p>
-        Vitium Group recruits individuals who value clarity, structure, operational integrity, and long‑term accountability.
-      </p>
-    </div>
-
-    <div class="section-divider"></div>
-
-    <h2>Our Culture</h2>
-    <div class="text-block">
-      <p>
-        Vitium Group operates with precision and purpose. We build platforms that protect truth, enhance safety,
-        and support organisations working in complex, high‑pressure environments.
-      </p>
-      <p>
-        We value disciplined thinking, structured workflows, and a commitment to operational excellence.
-      </p>
-    </div>
-
-    <div class="section-divider"></div>
-
-    <h2>Roles & Opportunities</h2>
-    <div class="text-block">
-      <ul>
-        <li>Software Engineering (Platform, Infrastructure, Telemetry)</li>
-        <li>Data Governance & Evidence Integrity</li>
-        <li>Field Operations & Deployment</li>
-        <li>Digital Infrastructure Workflow Design</li>
-        <li>VISL™ Sensing & Installation Specialists</li>
-        <li>Programme Reporting & Oversight</li>
-        <li>Operational Governance & Compliance</li>
-      </ul>
-    </div>
-
-    <div class="section-divider"></div>
-
-    <h2>What We Look For</h2>
-    <div class="text-block">
-      <ul>
-        <li>Structured, disciplined thinkers</li>
-        <li>Strong operational awareness</li>
-        <li>Commitment to truth, clarity, and accountability</li>
-        <li>Ability to work in governed, high‑integrity environments</li>
-        <li>Technical competence and willingness to learn</li>
-      </ul>
-    </div>
-
-    <div class="section-divider"></div>
-
-    <h2>How to Apply</h2>
-    <div class="text-block">
-      <p>
-        To apply for a role at Vitium Group, please contact our recruitment team through the
-        <a href="contact.html" style="color: var(--vitium-orange); text-decoration: underline;">Contact page</a>.
-      </p>
-      <p>
-        Include your CV, relevant experience, and a short statement outlining your interest in evidence governance
-        or intelligent sensing systems.
-      </p>
-    </div>
-
-  </div>
-
-  <footer>
-    © 2026 Vitium Group Ltd. All rights reserved. Patent Pending.
-  </footer>
->>>>>>> baaf5380f8652c6fa70dda636ea207b3be024a76
-
 </body>
 </html>
